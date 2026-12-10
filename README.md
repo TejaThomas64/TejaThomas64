@@ -10,10 +10,6 @@ I enjoy figuring out how things work, experimenting with new technologies, and t
 
 </div>
 
-<!-- Replace this with your own GIF after uploading it to the assets folder -->
-<div align="center">
-  <img src="./assets/your-animation.gif" width="85%" alt="Profile banner" />
-</div>
 
 ---
 
